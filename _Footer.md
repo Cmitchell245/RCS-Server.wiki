@@ -14,7 +14,7 @@ For me, IT has never been just about the money—it's about the passion for lear
 
 At the time of writing, I am studying for the CompTIA Network+ certification while continuing to expand this lab. Although the environment is still a work in progress, I have already:
 
-* Configured VLAN ports on a Cisco Catalyst 2960-X switch.
+* Using opnsense
 * Installed Debian Linux on a dedicated lab laptop.
 * Begun documenting configurations, troubleshooting procedures, and standard operating procedures.
 * Continued expanding the lab as I learn new networking and systems administration concepts.
