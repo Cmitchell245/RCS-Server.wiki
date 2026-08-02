@@ -4,6 +4,10 @@ This guide explains how to enable and secure **Remote Desktop Protocol (RDP)** o
 
 The goal is to allow remote administration while reducing the risk of unauthorized access.
 
+
+<img width="686" height="386" alt="image" src="https://github.com/user-attachments/assets/a5a02ee0-9050-4c2d-9b7e-2989613c753d" />
+
+
 ---
 
 # Overview
@@ -337,14 +341,16 @@ Remote Computer
 
 # Security Checklist
 
-✅ RDP enabled
-✅ Network Level Authentication enabled
-✅ Windows Firewall enabled
-✅ No port forwarding for 3389
-✅ Strong passwords
-✅ Limited RDP users
-✅ Account lockout enabled
-✅ Windows updates installed
+*  RDP enabled
+*  Network Level Authentication enabled
+*  Windows Firewall enabled
+*  No port forwarding for 3389
+*  Strong passwords
+*  Limited RDP users
+*  Account lockout enabled
+*  Windows updates installed
+
+
 
 ---
 
