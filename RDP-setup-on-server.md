@@ -390,16 +390,70 @@ This is safer than exposing RDP.
 
 This documentation demonstrates a secure basic Windows Server RDP deployment for a home lab environment.
 
-Topics covered:
+***
 
-* Remote Desktop
-* Network Level Authentication
-* Windows Firewall
-* Account security
-* Safe remote administration
+# RDP Firewall Profile Configuration
 
----
+## Issue
 
-# License
+RDP stopped working after disabling the Public profile because Windows identified the network as Public instead of Private.
 
-MIT License
+## Solution
+
+Check the current network profile:
+
+```powershell
+Get-NetConnectionProfile
+```
+
+If the network is trusted, change it to Private:
+
+```powershell
+Set-NetConnectionProfile -NetworkCategory Private
+```
+
+Verify:
+
+```powershell
+Get-NetConnectionProfile
+```
+<img width="402" height="178" alt="image" src="https://github.com/user-attachments/assets/f72cd4b3-c468-4ff5-a6bd-1ffca6c58182" />
+
+***
+
+# NOTE: UDP 3389 is optional for improved RDP performance.
+
+## Security Notes
+
+* Keep Windows Firewall enabled.
+* Do not allow RDP on Public networks.
+* Do not expose TCP 3389 directly to the internet.
+* Use Private profile for trusted home or business networks.
+
+## Troubleshooting
+
+Check:
+
+```powershell
+Get-NetConnectionProfile
+```
+
+Confirm:
+
+```text
+Desktop:
+NetworkCategory: Private
+
+Server:
+NetworkCategory: Private
+```
+
+Verify RDP is listening:
+
+```powershell
+netstat -an | findstr 3389
+```
+
+<img width="538" height="46" alt="image" src="https://github.com/user-attachments/assets/397487d9-5e20-4393-843c-d0db08e85a71" />
+
+You should see TCP 0.0.0.0:3389 
