@@ -1,0 +1,393 @@
+# Secure Windows Server RDP Setup (Home Network)
+
+This guide explains how to enable and secure **Remote Desktop Protocol (RDP)** on Windows Server in a home or private network environment.
+
+The goal is to allow remote administration while reducing the risk of unauthorized access.
+
+---
+
+# Overview
+
+Remote Desktop allows you to manage your Windows Server from another computer.
+
+Secure setup:
+
+```text
+Your PC
+   |
+   | RDP + Network Level Authentication
+   |
+Windows Server
+   |
+   |
+Private Home Network
+```
+
+This guide assumes:
+
+* The server is inside your home network
+* RDP is not exposed directly to the internet
+* Windows Firewall is enabled
+
+---
+
+# Requirements
+
+* Windows Server 2019 / 2022 / 2025
+* Administrator access
+* Private network connection
+* A second Windows computer for testing RDP
+
+---
+
+# Step 1: Enable Remote Desktop
+
+On the Windows Server:
+
+Open:
+
+```
+Settings
+→ System
+→ Remote Desktop
+```
+
+Enable:
+
+```
+Remote Desktop: ON
+```
+
+Confirm the warning.
+
+---
+
+# Step 2: Enable Network Level Authentication (NLA)
+
+Enable:
+
+```
+Allow connections only from computers running Remote Desktop with Network Level Authentication
+```
+
+NLA improves security by requiring authentication before creating the remote desktop session.
+
+Benefits:
+
+* Reduces unnecessary session creation
+* Helps protect against some RDP attacks
+* Requires authentication before desktop access
+
+---
+
+# Step 3: Verify Windows Firewall Rules
+
+Open:
+
+```
+Windows Defender Firewall with Advanced Security
+```
+
+Go to:
+
+```
+Inbound Rules
+```
+
+Find:
+
+```
+Remote Desktop - User Mode (TCP-In)
+```
+
+Recommended settings:
+
+Allow:
+
+```
+Private Networks
+```
+
+Avoid:
+
+```
+Public Networks
+```
+
+---
+
+# Step 4: Confirm RDP Is Not Publicly Exposed
+
+Your router should NOT have:
+
+```
+TCP 3389 → Windows Server
+```
+
+port forwarding enabled.
+
+Unsafe:
+
+```
+Internet
+   |
+   |
+Port 3389
+   |
+Windows Server
+```
+
+Recommended:
+
+```
+Internet
+   |
+Router Firewall
+   |
+Home Network
+   |
+Windows Server
+```
+
+---
+
+# Step 5: Create a Dedicated User Account
+
+Avoid using the built-in Administrator account for daily remote access.
+
+Create a new account:
+
+```
+Settings
+→ Accounts
+→ Other Users
+```
+
+Add the user to:
+
+```
+Remote Desktop Users
+```
+
+Group:
+
+```
+Computer Management
+→ Local Users and Groups
+→ Groups
+→ Remote Desktop Users
+```
+
+---
+
+# Step 6: Use Strong Passwords
+
+RDP accounts should have:
+
+* Long passwords
+* Unique passwords
+* No reused credentials
+
+Recommended:
+
+```
+12+ characters
+Uppercase
+Lowercase
+Numbers
+Symbols
+```
+
+---
+
+# Step 7: Enable Account Lockout Protection
+
+Open:
+
+```
+Local Security Policy
+```
+
+Navigate:
+
+```
+Account Policies
+→ Account Lockout Policy
+```
+
+Recommended:
+
+```
+Account lockout threshold:
+5 attempts
+
+Account lockout duration:
+15 minutes
+```
+
+This reduces password guessing attacks.
+
+---
+
+# Step 8: Keep Windows Updated
+
+Enable automatic updates:
+
+```
+Settings
+→ Windows Update
+```
+
+Install:
+
+* Security updates
+* Cumulative updates
+* Driver updates when needed
+
+---
+
+# Step 9: Connect Using RDP
+
+From another Windows computer:
+
+Press:
+
+```
+Windows Key + R
+```
+
+Type:
+
+```
+mstsc
+```
+
+Enter the server IP:
+
+Example:
+
+```
+192.168.1.50
+```
+
+Login with your authorized account.
+
+---
+
+# Optional: Find Server IP Address
+
+On the server:
+
+Open Command Prompt:
+
+```cmd
+ipconfig
+```
+
+Example:
+
+```
+IPv4 Address . . . . . : 192.168.1.50
+```
+
+Use this address for RDP.
+
+---
+
+# Remote Access Outside Your Home
+
+Do not expose RDP directly to the internet.
+
+Avoid:
+
+```
+Internet
+   |
+Port 3389
+   |
+Windows Server
+```
+
+Better options:
+
+* VPN
+* Remote Desktop Gateway
+* Tailscale
+* WireGuard
+
+Secure design:
+
+```
+Remote Computer
+       |
+       |
+      VPN
+       |
+       |
+ Home Network
+       |
+       |
+ Windows Server
+       |
+       |
+    RDP + NLA
+```
+
+---
+
+# Security Checklist
+
+✅ RDP enabled
+✅ Network Level Authentication enabled
+✅ Windows Firewall enabled
+✅ No port forwarding for 3389
+✅ Strong passwords
+✅ Limited RDP users
+✅ Account lockout enabled
+✅ Windows updates installed
+
+---
+
+# Troubleshooting
+
+## Cannot Connect
+
+Check:
+
+* Server is powered on
+* Correct IP address
+* RDP enabled
+* Firewall allows RDP
+* User has permission
+
+---
+
+## Connection Works Locally But Not Remotely
+
+This is expected if:
+
+* No VPN exists
+* No Remote Desktop Gateway exists
+* Port forwarding is not configured
+
+This is safer than exposing RDP.
+
+---
+
+# Project Purpose
+
+This documentation demonstrates a secure basic Windows Server RDP deployment for a home lab environment.
+
+Topics covered:
+
+* Remote Desktop
+* Network Level Authentication
+* Windows Firewall
+* Account security
+* Safe remote administration
+
+---
+
+# License
+
+MIT License
