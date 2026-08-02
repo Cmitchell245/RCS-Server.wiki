@@ -87,3 +87,33 @@ Recommended VM settings:
 - **TPM:** Enable virtual TPM if supported
 
 A virtual machine is recommended for testing because it allows snapshots, easy recovery, and avoids modifying your main operating system.
+
+---
+# ONCE YOU ARE ON THE BOOT SECTOR YOU CAN CHOOSE THE FOLLOWING:
+
+### Windows Server 2025 Standard Evaluation
+Recommended for most labs and learning environments.
+
+Choose Standard if you want to test:
+
+- Active Directory Domain Services (AD DS)
+- DNS
+- DHCP
+- File Server
+- IIS/Web Server
+- Group Policy
+
+### Windows Server 2025 Datacenter Evaluation
+Choose Datacenter if you want to test advanced features such as:
+
+- Large-scale virtualization
+- Hyper-V environments
+- Software-defined networking
+- Storage Spaces Direct
+- Advanced datacenter features
+
+For a home lab, testing, or learning environment:
+
+✅ **Recommended: Windows Server 2025 Standard Evaluation with Desktop Experience**
+
+Avoid Server Core unless you specifically want a command-line-only server environment.
