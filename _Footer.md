@@ -2,21 +2,15 @@
 
 ## Overview
 
-This repository contains the Standard Operating Procedures (SOPs), configuration steps, and troubleshooting documentation for my personal mini network lab.
+This repository contains the standard operating procedures (SOPs), configuration guides, and troubleshooting documentation for my personal home lab.
 
-I am passionate about information technology and enjoy building, documenting, and troubleshooting enterprise technologies. This repository serves as both a learning resource and a knowledge base where I document the skills and techniques I develop through my home lab and my work at a Managed Service Provider (MSP).
+I am passionate about information technology and enjoy building, documenting, and troubleshooting enterprise technologies. This repository serves as both a learning resource and a portfolio where I document the skills and experience I gain through my home lab while preparing for the CompTIA Network+ and Cisco CCNA certifications.
 
-In addition to lab documentation, I also record troubleshooting procedures, best practices, and lessons learned from real-world scenarios. My self-hosted BookStack instance is used to securely organize documentation, including infrastructure notes and password management.
+My lab consists of OPNsense, a TP-Link managed switch, a Windows 11 Pro workstation, a Windows Server system, and a PlayStation 5 connected through separate VLANs. I also use a self-hosted BookStack instance to organize infrastructure documentation, operational notes, troubleshooting procedures, and other technical documentation.
 
 ## Motivation
 
-For me, IT has never been just about the money—it's about the passion for learning and solving problems. I believe that with curiosity, dedication, and a strong work ethic, you can continue to grow and succeed in this industry.
+For me, IT has never been just about earning a paycheck. It is about continuously learning, solving problems, and developing practical skills through hands on experience. Every project in this repository helps strengthen my understanding of networking, systems administration, and enterprise documentation.
 
-At the time of writing, I am studying for the CompTIA Network+ certification while continuing to expand this lab. Although the environment is still a work in progress, I have already:
+This lab is an ongoing project that will continue to grow as I gain experience, earn certifications, and build more advanced networking and infrastructure solutions.
 
-* Using opnsense
-* Installed Debian Linux on a dedicated lab laptop.
-* Begun documenting configurations, troubleshooting procedures, and standard operating procedures.
-* Continued expanding the lab as I learn new networking and systems administration concepts.
-
-This repository will continue to grow as I gain experience, earn certifications, and build more advanced networking and infrastructure projects.
