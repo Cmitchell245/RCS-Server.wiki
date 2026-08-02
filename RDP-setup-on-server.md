@@ -107,7 +107,9 @@ Find:
 Remote Desktop - User Mode (TCP-In)
 ```
 
-<img width="470" height="69" alt="image" src="https://github.com/user-attachments/assets/467dd7b7-e049-4e37-8485-5232add41a79" />
+<img width="377" height="59" alt="image" src="https://github.com/user-attachments/assets/f6bc0e1d-90b6-4d0f-81b7-39e05c740aab" />
+
+Disable Shadow RDP and UDP if you would like.
 
 
 Recommended settings:
