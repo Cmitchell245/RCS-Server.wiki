@@ -14,10 +14,10 @@ Select the tools you need, click **Next**, and proceed with the installation. Yo
 
 ***
 
-# For windows pro
+# For Windows Pro
 
-Tools are under the same as server, however the GUI is different:
+Tools are available under the same **Windows Features** section as Windows Server; however, the GUI layout is different:
 
 <img width="403" height="356" alt="image" src="https://github.com/user-attachments/assets/d17a56cb-f23e-426b-a0d3-ff90a19500c2" />
 
-Select accordingly and then reset PC or update as needed. 
+Select the features you need, then restart your PC or install any required updates as needed for the changes to take effect.
