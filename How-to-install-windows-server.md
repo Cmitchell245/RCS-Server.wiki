@@ -112,8 +112,5 @@ Choose Datacenter if you want to test advanced features such as:
 - Storage Spaces Direct
 - Advanced datacenter features
 
-For a home lab, testing, or learning environment:
-
-✅ **Recommended: Windows Server 2025 Standard Evaluation with Desktop Experience**
-
-Avoid Server Core unless you specifically want a command-line-only server environment.
+     1. Desktop experience = GUI
+     2. SERVER CORE = TERMINAL BASED
