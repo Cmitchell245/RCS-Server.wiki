@@ -11,3 +11,13 @@ To find this list, go to **Turn Windows features on or off**:
 This will display a list of the available tools and features that can be installed and used.
 
 Select the tools you need, click **Next**, and proceed with the installation. You may need to restart or update your computer for the changes to take effect.
+
+***
+
+# For windows pro
+
+Tools are under the same as server, however the GUI is different:
+
+<img width="403" height="356" alt="image" src="https://github.com/user-attachments/assets/d17a56cb-f23e-426b-a0d3-ff90a19500c2" />
+
+Select accordingly and then reset PC or update as needed. 
