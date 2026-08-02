@@ -391,6 +391,12 @@ This is safer than exposing RDP.
 
 ---
 
+# EXAMPLE OF WHAT RDP LOOKS LIKE WHEN WORKING
+
+<img width="460" height="623" alt="image" src="https://github.com/user-attachments/assets/e17037a7-4b24-4ebc-b39c-81c946f30e91" />
+
+***
+
 # Project Purpose
 
 This documentation demonstrates a secure basic Windows Server RDP deployment for a home lab environment.
