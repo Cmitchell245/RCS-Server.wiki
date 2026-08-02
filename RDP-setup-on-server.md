@@ -104,7 +104,13 @@ Find:
 Remote Desktop - User Mode (TCP-In)
 ```
 
+<img width="470" height="69" alt="image" src="https://github.com/user-attachments/assets/467dd7b7-e049-4e37-8485-5232add41a79" />
+
+
 Recommended settings:
+
+<img width="419" height="511" alt="image" src="https://github.com/user-attachments/assets/e8dcbb15-38ab-4927-883c-4c5b90dfd510" />
+
 
 Allow:
 
