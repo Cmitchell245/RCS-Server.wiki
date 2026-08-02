@@ -52,17 +52,20 @@ Open:
 
 ```
 Settings
-→ System
+→ Server Management
 → Remote Desktop
 ```
+
+<img width="545" height="366" alt="image" src="https://github.com/user-attachments/assets/e9a2df6a-3b50-49a3-90ab-27d6f08ddf83" />
 
 Enable:
 
 ```
-Remote Desktop: ON
+Remote Desktop: Enabled
 ```
 
 Confirm the warning.
+
 
 ---
 
