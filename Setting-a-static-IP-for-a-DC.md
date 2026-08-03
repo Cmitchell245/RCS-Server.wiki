@@ -28,3 +28,20 @@ If you use the wrong gateway, your IP configuration will not work. Make sure you
 
 ```cmd
 ipconfig /all
+
+
+***
+
+# IMPORTANT TROUBLESHOOTING
+
+I found that the server was not correctly connecting or picking up as a static IP. Upon further investigating I found that it is because IPV6 was causing a conflict between my static IP. 
+
+Fix:
+
+* Go back into the network panel and properties. 
+* Disable IPV6 
+
+<img width="238" height="26" alt="image" src="https://github.com/user-attachments/assets/fe63ec62-486a-43aa-990d-5b2a43fcaee6" />
+
+
+**This should resolve your problem!**
