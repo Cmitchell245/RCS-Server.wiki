@@ -28,20 +28,26 @@ If you use the wrong gateway, your IP configuration will not work. Make sure you
 
 ```cmd
 ipconfig /all
+```
 
 
 ***
 
-# IMPORTANT TROUBLESHOOTING
+# Important Troubleshooting
 
-I found that the server was not correctly connecting or picking up as a static IP. Upon further investigating I found that it is because IPV6 was causing a conflict between my static IP. 
+If your server is not connecting correctly or is not using the configured static IP address, the issue may be caused by an **IPv6 conflict**.
 
-Fix:
+## Resolution
 
-* Go back into the network panel and properties. 
-* Disable IPV6 
+1. Open the **Network Connections** panel.
+2. Right-click your network adapter and select **Properties**.
+3. Uncheck **Internet Protocol Version 6 (TCP/IPv6)**.
+4. Click **OK** to save the changes.
 
-<img width="238" height="26" alt="image" src="https://github.com/user-attachments/assets/fe63ec62-486a-43aa-990d-5b2a43fcaee6" />
+<p align="center">
+  <img width="238" alt="Disable IPv6" src="https://github.com/user-attachments/assets/fe63ec62-486a-43aa-990d-5b2a43fcaee6">
+</p>
 
+> **Note:** In some environments, IPv6 can interfere with a static IPv4 configuration, preventing the server from communicating correctly. Disabling IPv6 resolves this issue in those cases.
 
-**This should resolve your problem!**
+**After disabling IPv6, your server should be able to connect using the configured static IP address.**
